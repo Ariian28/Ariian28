@@ -7,4 +7,4 @@ I learn by building, testing and documenting.
 🌱 **Learning:** Network security · Linux hardening · Web application security
 
 💻 GitHub: [Ariian28](https://github.com/Ariian28)<br>
-💼 LinkedIn: [add your LinkedIn URL](https://www.linkedin.com/in/)
+💼 LinkedIn: www.linkedin.com/in/arian-olivas-lópez-557b52402
